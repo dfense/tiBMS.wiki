@@ -33,7 +33,24 @@ The best possible advantage of producing hundreds of Power Packs for the demandi
 * Simpler User Interface
 By migrating away from Todays LiFePO4 to a more modern NCM cell technology provides all these feature upgrades at a lower price !! The ability for the manufacturing to continue to optimize, and stability of the Lithium industry supply channels to form, has allowed vendor relationships and contacts to be established. 
 
-Proposal will state the samples obtained, and prototype NCM systems we currently have, to proceed in upgrading to NCM cells. This will improve an existing 73+lb 2.5kWh system, reduced to a 48lb 3.1kWh system at a 20% lower price.
+Proposal will state the samples obtained, and prototype NCM systems we currently have, to proceed in upgrading to NCM cells. This will improve an existing 73+lb 2.5kWh system, reduced to a 48lb 3.1kWh system at a 20% lower price. The effort can be measured with the following milestones
+* Produce a desirable case redesign. Approach is to go all Plastic enclosure
+* Reduced UserInterface. ON/OFF switch, LED power meter (possible dual OLED screen for wow factor)
+* Improved connected, power saving feature above
+* reduced wiring harness complexity, integrated PCB for all interconnects possible, eliminate PCBs
+* Diagnostic tools for service centers
+* Mobile application (alerts and SOC notifications built in, perhaps Actuator control additional)
+* Cloud Service - location and historic analytics tracking. (global state awareness by owner or services)
 
 # Next Generation
 Caution to not over invest or fixate on the existing system is challenged based on the problem to solve. Relationship with Intersil has proven that their IC can reduce BMS cost nearly 50% and provide more features integrated into the IC that we currently have as external discrete components. This can prove to get into more price competitive industries and lower powered battery products. 
+
+# Other
+Other topics other than battery include, but not limited to
+* Inverter 
+* Charger integration
+* Solar MPPT controller
+* Genset controller, Land/Shore power management
+* Cluster power applications
+* Actuator applications
+
