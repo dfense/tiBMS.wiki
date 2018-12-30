@@ -24,7 +24,9 @@ The entire point of designing the BQ76 BMS was to have network connectivity at i
 
 Changes in the networking fabric have been working at exponential improvements, and options far better than 802.15.4 exist today, with higher speed transfers, lower power, industry standardization, and interoperability. Perhaps the most important feature today is lack of a Gateway device to interact direct with IP based systems. This allows an 802.11.x network to directly interact with the proposed WiFi mesh most desired.
 
-Proposal will state a rewrite of the existing atmel based driver to a Tensilica Xtensa Dual Core WiFi/BLE processor has enormous value, firmware stack, and price value (@ < $3 per SOM). This will allow Bluetooth diagnostic, configuration, and WiFi connectivity simultaneous on all battery data, and control. 
+Proposal will state a rewrite of the existing atmel based driver to a Tensilica Xtensa Dual Core WiFi/BLE processor has enormous value, firmware stack, and price value (@ < $3 per SOM). This will allow Bluetooth diagnostic, configuration, and WiFi connectivity simultaneous on all battery data, and control. These network options range from BLE broadcast (soon unicast) mesh, beaconing, and central/peripheral config, to 802.11.x star/mesh hybrids.
+
+Once the BMS driver has a rewrite on this new 32bit dual core, we can enable the wireless control of the battery from an onsite mesh, to a global cloud reachability. 
 
 # Chemical Upgrade
 The best possible advantage of producing hundreds of Power Packs for the demanding Entertainment Industry was the customer and user feedback of the community. The #1, #2, #3 items ranked from multiple years of deployment, sales, rentals use were (not in priority order)
