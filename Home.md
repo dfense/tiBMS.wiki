@@ -32,7 +32,8 @@ Once the BMS driver has a rewrite on this new 32bit dual core, we can enable the
 The best possible advantage of producing hundreds of Power Packs for the demanding Entertainment Industry was the customer and user feedback of the community. The #1, #2, #3 items ranked from multiple years of deployment, sales, rentals use were (not in priority order)
 * Smaller Size
 * Lighter Weight
-* Simpler User Interface
+* Simpler User Interface  
+
 By migrating away from Todays LiFePO4 to a more modern NCM cell technology provides all these feature upgrades at a lower price !! The ability for the manufacturing to continue to optimize, and stability of the Lithium industry supply channels to form, has allowed vendor relationships and contacts to be established. 
 
 Proposal will state the samples obtained, and prototype NCM systems we currently have, to proceed in upgrading to NCM cells. This will improve an existing 73+lb 2.5kWh system, reduced to a 48lb 3.1kWh system at a 20% lower price. The effort can be measured with the following milestones
